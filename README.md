@@ -6,6 +6,7 @@ Repository for awesome spatial/visual reasoning MLLMs.  (focus more on embodied 
 
 ## Image
 
+1. [NeurIPS 2026] Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines [[Paper](https://arxiv.org/abs/2611.11344)] [[Code](https://github.com/tmlr-group/Spatial-Harness)] [[Project](https://spatial-harness.github.io/)]
 1. [arxiv 2506] VGR: Visual Grounded Reasoning [[Datasets](https://huggingface.co/BytedanceDouyinContent/VGR)] 
 2. [arxiv 2505] Tool-Star: Empowering LLM-Brained Multi-Tool Reasoner via Reinforcement Learning [[Code](https://github.com/dongguanting/Tool-Star)] 
 3. [arxiv 2505] Active-o3 : Empowering Multimodal Large Language Models with Active Perception via GRPO [[Code](https://github.com/aim-uofa/Active-o3)] 
