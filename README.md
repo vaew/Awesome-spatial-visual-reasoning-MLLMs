@@ -79,6 +79,7 @@ Repository for awesome spatial/visual reasoning MLLMs.  (focus more on embodied 
 9. [arxiv 2503] TimeZero: Temporal Video Grounding with Reasoning-Guided LVLM [[Code](https://github.com/www-Ye/TimeZero)]
 10. [arxiv 2412, CVPR'25] Video-3D LLM: Learning Position-Aware Video Representation for 3D Scene
     Understanding [[Code](https://github.com/LaVi-Lab/Video-3D-LLM)] [[Dataset](https://huggingface.co/datasets/zd11024/Video-3D-LLM_data)] 
+11. [arxiv 2610] [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) [[Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)] [[GitHub](https://github.com/neuroailab/psi-0.6)]
 
     
 
